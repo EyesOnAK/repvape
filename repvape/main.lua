@@ -16,7 +16,7 @@ end
 if Queue and not shared.RepTeleportQueued then
 	shared.RepTeleportQueued = true
 
-	local Source: string = 'game:HttpGet("https://raw.githubusercontent.com/rpbrcs/repvape/main/init.lua", true)'
+	local Source: string = 'game:HttpGet("https://raw.githubusercontent.com/EyesOnAK/repvape/main/repvape/init.lua", true)'
 	local Script: string = `loadstring({Source}, "init")()`
 	if shared.repdev then
 		Script = `shared.repdev = true\n{Script}`

@@ -19,7 +19,7 @@ end
 
 local HttpService: HttpService = cloneref(game:GetService("HttpService"))
 
-local REPO = "rpbrcs/repvape"
+local REPO = "EyesOnAK/repvape"
 local BRANCH = "main"
 
 local function EnsureFolders(FilePath: string): ()
@@ -97,7 +97,7 @@ if not (shared.VapeDeveloper or shared.RepDeveloper) then
                         continue
                     end
 
-                    local relPath: string = item.path:gsub("^src/", "")
+                    local relPath: string = item.path:gsub("^src/", ""):gsub("^repvape/", "")
                     local wanted = relPath == "main.lua"
                         or relPath:find("^games/") ~= nil
                         or relPath:find("^dropdown/") ~= nil
