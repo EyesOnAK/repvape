@@ -67108,7 +67108,7 @@ local v605 = setmetatable
 											local v4958 = Get(ClientDamageBlock, "PlaceBlock")
 											local Index = v4958
 											local v4960 = {}
-											function v4960:CallServer(...)
+											function v4960.CallServer(...)
 												local v4961 = table_pack(select_(2, ...))
 												local v4962 = math.max(v4951, os.clock())
 												v4951 = v4962 + (1.04 + Ping.Jitter * 2.5) / Data.Storage.PlaceCPS
